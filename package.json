@@ -1,0 +1,11 @@
+{
+  "name": "makefun-u-neon-autonomous-funniest-one-line-excu-20261213-4fx5",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-line excuse for adding a 400-line config file just to print hello world.",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
